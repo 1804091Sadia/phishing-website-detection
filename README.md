@@ -224,10 +224,10 @@ Please also cite the original datasets listed in [`data/README.md`](data/README.
 ## Authors
 
 - **Sadia Islam Nova**, Department of CSE, Chittagong University of Engineering & Technology (CUET). [Portfolio](https://1804091sadia.github.io/)
-- **Annesha Das**, CUET (Undergrad Supervisor)
-- **Ashim Dey**, CUET (supervisor)
+- **Annesha Das**, CUET (undergraduate thesis supervisor)
+- **Ashim Dey**, CUET
 
-This work was my BSc final-year project at CUET, supervised by Ashim Dey. I presented it orally at IEEE ICCIT 2024 in Cox's Bazar, Bangladesh.
+This work was my BSc final-year thesis at CUET, supervised by Annesha Das. After the thesis, Ashim Dey guided its preparation for publication. I presented the paper orally at IEEE ICCIT 2024 in Cox's Bazar, Bangladesh.
 
 ## License
 
