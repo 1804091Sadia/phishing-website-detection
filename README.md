@@ -223,7 +223,7 @@ Please also cite the original datasets listed in [`data/README.md`](data/README.
 
 ## Authors
 
-- **Sadia Islam Nova**, Department of CSE, Chittagong University of Engineering & Technology (CUET). [Google Scholar](https://scholar.google.com/citations?user=8EyEEboAAAAJ) · [LinkedIn](https://www.linkedin.com/in/sadia-islam-nova)
+- **Sadia Islam Nova**, Department of CSE, Chittagong University of Engineering & Technology (CUET). [Portfolio](https://1804091sadia.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=8EyEEboAAAAJ) · [LinkedIn](https://www.linkedin.com/in/sadia-islam-nova)
 - **Annesha Das**, CUET (undergraduate thesis supervisor)
 - **Ashim Dey**, CUET
 
