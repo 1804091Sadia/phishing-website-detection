@@ -190,7 +190,9 @@ Then run notebook 01. Feature extraction makes network requests (WHOIS, Google s
 
 ## Notes on the code and data
 
-- The outputs shown in the notebooks are from the original runs. Only file paths were changed for this repository layout. The deep-learning notebooks were originally run on Google Colab.
+- The notebooks are the original research notebooks with their saved outputs. Only file paths were changed and warning messages removed. Some cells were run out of order during the original work, so the run numbers ([1], [2], …) are not always sequential. For a clean, top-to-bottom re-run of Table III, use `src/reproduce_table3.py`.
+- The deep-learning notebooks were run on Google Colab (GPU). In `dl_rfecv.ipynb`, Colab cleared the cell run numbers when the session was reset, but all outputs are preserved.
+- The deep-learning models train for up to 50 epochs with early stopping (patience 5, best weights restored), so each model stops at a different epoch. The LSTM in `dl_mutual_information.ipynb` was trained for a fixed 20 epochs without early stopping.
 - The RFECV step uses a Random Forest without a fixed seed, so the selected subset changes between runs. The run behind Fig. 3 of the paper selected 22 features (notebook 07a). Notebook 07 kept all 35, and a later run (notebook 08) kept 16.
 - The domain and HTML/JavaScript features depend on live lookups at extraction time. In the released `final_data.csv`, `google_index`, `age_of_domain`, `dns_record`, `favicon`, `on_mouseover`, `RightClick` and `popUpWindow` hold a single value for every URL. The models therefore learn mainly from the URL-string features, which matches the feature-importance plot. Rebuilding these features with live WHOIS/DNS and page-content crawling is the main item of future work.
 
