@@ -222,7 +222,7 @@ Please also cite the original datasets listed in [`data/README.md`](data/README.
 ## Authors
 
 - **Sadia Islam Nova**, Department of CSE, Chittagong University of Engineering & Technology (CUET). [Portfolio](https://1804091sadia.github.io/)
-- **Annesha Das**, CUET
+- **Annesha Das**, CUET (Undergrad Supervisor)
 - **Ashim Dey**, CUET (supervisor)
 
 This work was my BSc final-year project at CUET, supervised by Ashim Dey. I presented it orally at IEEE ICCIT 2024 in Cox's Bazar, Bangladesh.
