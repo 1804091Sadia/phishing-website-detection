@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite the paper below."
+title: "Phishing Website Detection with Multi-Feature Extraction and Ensemble Learning"
+type: software
+authors:
+  - given-names: Sadia Islam
+    family-names: Nova
+  - given-names: Annesha
+    family-names: Das
+  - given-names: Ashim
+    family-names: Dey
+repository-code: "https://github.com/1804091Sadia/phishing-website-detection"
+license: MIT
+keywords:
+  - phishing detection
+  - cybersecurity
+  - machine learning
+  - ensemble learning
+  - feature selection
+preferred-citation:
+  type: conference-paper
+  title: "Multi-Feature Extraction-Based Phishing Website Detection Using Ensemble Learning"
+  authors:
+    - given-names: Sadia Islam
+      family-names: Nova
+    - given-names: Annesha
+      family-names: Das
+    - given-names: Ashim
+      family-names: Dey
+  collection-title: "2024 27th International Conference on Computer and Information Technology (ICCIT)"
+  publisher:
+    name: IEEE
+  conference:
+    name: "27th International Conference on Computer and Information Technology (ICCIT)"
+    city: "Cox's Bazar"
+    country: BD
+  start: 861
+  end: 866
+  year: 2024
+  doi: "10.1109/ICCIT64611.2024.11021929"

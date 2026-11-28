@@ -1,0 +1,27 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Training logs written by CatBoost
+catboost_info/
+
+# Raw downloads and generated data (see data/README.md)
+data/raw/
+data/url_data.csv
+data/train_set.csv
+data/test_set.csv
+data/feature_importance.csv
+data/mutual_features.csv
+data/RFECV_features.csv
+notebooks/*.csv
+notebooks/deep_learning/*.csv
+benchmarks/*/data/*
+!benchmarks/*/data/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

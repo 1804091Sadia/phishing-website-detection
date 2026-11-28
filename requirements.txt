@@ -1,0 +1,19 @@
+# Python 3.12. These versions reproduce Table III exactly with src/reproduce_table3.py.
+# (scikit-learn 1.6+ changed AdaBoost's default algorithm, which changes its result.)
+numpy==1.26.4
+pandas==2.2.2
+scipy
+scikit-learn==1.5.1
+xgboost==2.0.3
+catboost==1.2.5
+matplotlib
+seaborn
+jupyterlab
+
+# Deep-learning notebooks (originally run on Google Colab)
+tensorflow
+
+# Feature extraction (notebook 01 only; makes network requests)
+requests
+whois
+googlesearch-python
